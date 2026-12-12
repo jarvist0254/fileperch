@@ -2,6 +2,8 @@
 
 Find Windows files by name and keyword. Review matching paths and storage before acting.
 
+**Community:** [Join the JE Horizon Discord][je-horizon-discord] for questions, benchmarks, and early access.
+
 [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Download-9NQXV7HD0MMX?style=flat&logo=windows)](https://apps.microsoft.com/detail/9NQXV7HD0MMX)
 [![Product Overview](https://img.shields.io/badge/JE_Horizon-Official_Website-0ea5e9?style=flat)](https://fileperch.jehorizon.com/)
 
@@ -78,3 +80,7 @@ Credit applies to this public product documentation. See the repository license 
   url = {https://github.com/jarvist0254/fileperch}
 }
 ```
+
+Questions or feedback? [Join the JE Horizon Discord][je-horizon-discord].
+
+[je-horizon-discord]: https://discord.gg/PtuHZDv5ju
