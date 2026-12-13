@@ -2,7 +2,7 @@
 
 Find Windows files by name and keyword. Review matching paths and storage before acting.
 
-**Community:** [Join the JE Horizon Discord][je-horizon-discord] for questions, benchmarks, and early access.
+**Community:** [Join the JE Horizon Discord][je-horizon-discord] for product questions and discussion.
 
 [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Download-9NQXV7HD0MMX?style=flat&logo=windows)](https://apps.microsoft.com/detail/9NQXV7HD0MMX)
 [![Product Overview](https://img.shields.io/badge/JE_Horizon-Official_Website-0ea5e9?style=flat)](https://fileperch.jehorizon.com/)
